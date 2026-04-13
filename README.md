@@ -1,14 +1,12 @@
-# 📊 E-Commerce Customer Behavior Analysis (Online Retail II)
+# E-Commerce Customer Behavior Analysis (Online Retail II)
 
-## 🚀 Project Overview
+## Project Overview
 
 This project analyzes a large-scale e-commerce dataset to uncover **non-obvious patterns in customer behavior and revenue generation**.
 
 The analysis goes beyond basic statistics to apply **advanced data analysis techniques**, focusing on extracting actionable business insights.
 
----
-
-## 🎯 Objectives
+## Objectives
 
 - Identify high-value customer segments
 - Understand customer behavior across time and geography
@@ -16,9 +14,7 @@ The analysis goes beyond basic statistics to apply **advanced data analysis tech
 - Detect hidden patterns using advanced analytical techniques
 - Provide actionable business recommendations
 
----
-
-## 📂 Dataset
+## Dataset
 
 - Dataset: Online Retail II
 - Size: ~1,000,000+ transactions
@@ -32,9 +28,7 @@ The analysis goes beyond basic statistics to apply **advanced data analysis tech
   - CustomerID
   - Country
 
----
-
-## 🧠 Analytical Approach
+## Analytical Approach
 
 This project applies multiple advanced data analysis techniques:
 
@@ -48,9 +42,7 @@ This project applies multiple advanced data analysis techniques:
 - 🔹 Missing data pattern analysis
 - 🔹 Correlation analysis (statistical validation)
 
----
-
-## ⚙️ Data Processing
+## Data Processing
 
 ### Data Cleaning
 
@@ -71,20 +63,16 @@ This project applies multiple advanced data analysis techniques:
 - Customer lifetime metrics
 - Percentile-based segmentation
 
----
+## Key Insights
 
-## 📊 Key Insights
-
-### 🔥 1. Revenue is Highly Concentrated
+### 1. Revenue is Highly Concentrated
 
 - Top 10% of customers generate ~64% of total revenue
 - Indicates strong revenue inequality
 
-👉 **Business Impact:** Focus on retaining high-value customers
+**Business Impact:** Focus on retaining high-value customers
 
----
-
-### 🔍 2. Customer Behavior is Multi-Dimensional
+### 2. Customer Behavior is Multi-Dimensional
 
 - Spending depends on **Country + Time + Segment**
 - Patterns disappear in single-variable analysis
@@ -110,8 +98,6 @@ This project applies multiple advanced data analysis techniques:
 
 **Business Impact:** Build loyalty programs for VIPs
 
----
-
 ### 6. Revenue is Volume-Driven
 
 - Revenue correlates more with **Quantity** than Price
@@ -122,14 +108,12 @@ This project applies multiple advanced data analysis techniques:
 
 📁 ecommerce-analysis
 │
-├── 📓 Ecommerce_Analysis.ipynb # Main notebook
-├── 📄 README.md # Project documentation
-├── 📄 Summary.pdf # Insights document
-└── 📊 dataset/ # Dataset (optional)
+├── Ecommerce_Analysis.ipynb # Main notebook
+├── README.md # Project documentation
+├── Summary.pdf # Insights document
+└── dataset/ # Dataset (optional)
 
----
-
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -137,18 +121,14 @@ This project applies multiple advanced data analysis techniques:
 - Matplotlib
 - Seaborn
 
----
-
-## 📌 Key Learnings
+## Key Learnings
 
 - Importance of multi-dimensional analysis
 - Difference between correlation and causation
 - Value of feature engineering in uncovering hidden patterns
 - How to translate data into business insights
 
----
-
-## 🎤 Presentation
+## Presentation
 
 This project includes:
 
@@ -156,9 +136,7 @@ This project includes:
 - Summary document (insights)
 - Screen recording explanation
 
----
-
-## 🏁 Conclusion
+## Conclusion
 
 This analysis demonstrates that:
 
@@ -168,14 +146,10 @@ This analysis demonstrates that:
 
 By applying advanced analytical techniques, this project provides **data-driven strategies for improving business performance**.
 
----
+## Author
 
-## 👤 Author
+**Abdulaziz**
 
-**[Abdulaziz]**
-
----
-
-## ⭐ If you found this useful
+## If you found this useful
 
 Give this repo a ⭐ to support the project!
